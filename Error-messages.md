@@ -2,6 +2,10 @@
 
 ## Particularly unhelpful error messages
 
+### Syntax errors
+
+See [issue #124](/probmods/webppl/issues/124): Readable error messages for syntax errors
+
 ~~~~
 /Users/mht/webppl/node_modules/esprima/esprima.js:5446
             throw e;
