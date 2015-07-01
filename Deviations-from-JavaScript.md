@@ -1,5 +1,3 @@
-# Deviations from JavaScript
-
 ## The order in which functions are defined matters in the presence of wrappers/decorators
 
 For example, this works as expected:
