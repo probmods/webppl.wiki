@@ -1,4 +1,4 @@
-## The order in which functions are defined matters in the presence of wrappers/decorators
+### The order in which functions are defined matters in the presence of wrappers/decorators
 
 For example, this works as expected:
 
@@ -18,7 +18,7 @@ f(); // "Uncaught ReferenceError: g is not defined"
 
 See [#61](https://github.com/probmods/webppl/issues/61).
 
-## Variable scope
+### Variable scope
 
 In JS, the consequent and alternate blocks of an `if` statement don't introduce new scopes. They do in WebPPL:
 
@@ -33,7 +33,7 @@ x // "Uncaught ReferenceError: x is not defined"
 
 See [#103](https://github.com/probmods/webppl/issues/103).
 
-## `arguments` not always available
+### `arguments` not always available
 
 In some situations the built-in `arguments` may not be available for the entirety of the function body:
 
@@ -50,19 +50,19 @@ f(1,2,3); // => [], rather than [1,2,3]
 
 See [#31](https://github.com/probmods/webppl/issues/31).
 
-## Can't pass primitives to higher-order functions
+### Can't pass primitives to higher-order functions
 
 Higer-order functions written in WebPPL don't work when passed primitive JS functions. Perhaps less importantly, higher order JS primitives won't work when passed WebPPL functions.
 
 See [#30](https://github.com/probmods/webppl/issues/30).
 
-## Function declarations (statements) not supported
+### Function declarations (statements) not supported
 
 Functions can only be created with function expressions.
 
 See [#2](https://github.com/probmods/webppl/issues/2).
 
-## Implicit `return`
+### Implicit `return`
 
 WebPPL functions sometimes (always?) implicitly return the value of the last expression evaluated:
 
