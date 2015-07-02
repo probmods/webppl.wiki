@@ -50,3 +50,16 @@ Error: returnify
     at /Users/mht/webppl/src/syntax.js:51:16
     at Array.2 (/Users/mht/webppl/src/syntax.js:35:16)
 ~~~~
+
+This happens when the webppl code being run doesn't have a returnable object.
+If the last line of the program ended with
+``` javascript
+var foo = Enumerate(model, params);
+```
+then this error triggers.
+If it is modified so
+``` javascript
+var foo = Enumerate(model, params);
+foo
+```
+it goes away.
