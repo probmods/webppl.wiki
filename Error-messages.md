@@ -25,3 +25,28 @@ Error: Line 167: Unexpected identifier
 ~~~~
 
 Actual error: missing ":" (as part of a "x? y: z" chunk) on line 105
+
+---
+I'm not sure what this one means. I think I get an error because of inference (running the model once through doesn't throw an error). 
+
+~~~~
+{ type: 'VariableDeclaration',
+  declarations: [ { type: 'VariableDeclarator', id: [Object], init: [Object] } ],
+  kind: 'var' }
+returnify
+
+/Users/mht/webppl/src/syntax.js:20
+    throw new Error(message);
+          ^
+Error: returnify
+    at /Users/mht/webppl/src/syntax.js:20:11
+    at loop (/Users/mht/webppl/src/syntax.js:47:14)
+    at /Users/mht/webppl/src/syntax.js:51:16
+    at Array.4 (/Users/mht/webppl/src/syntax.js:35:16)
+    at loop (/Users/mht/webppl/src/syntax.js:50:24)
+    at /Users/mht/webppl/src/syntax.js:51:16
+    at Array.3 (/Users/mht/webppl/src/syntax.js:35:16)
+    at loop (/Users/mht/webppl/src/syntax.js:50:24)
+    at /Users/mht/webppl/src/syntax.js:51:16
+    at Array.2 (/Users/mht/webppl/src/syntax.js:35:16)
+~~~~
