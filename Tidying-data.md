@@ -30,15 +30,23 @@ Per the suggestions of [#146](https://github.com/probmods/webppl/issues/146).
 
 ### Selecting data
 
-In R, you can select a single column with something like `df$workerid`, and get back all the workerids. In webppl, we would write `_.pluck(df,"workerid")`
+In R, you can select a single column with something like `df$workerid`, and get back all the workerids. In webppl, we would write 
 
+~~~~
+_.pluck(df,"workerid")
+~~~~
 #### Get factor levels
 
-In R, you can get the unique levels of a factor (i.e. a categorical variable) by calling `factor(df$condition)`. In webppl, we would write `_.uniq(_.pluck(df,"condition"))`. This can be useful for later grouping the data.
+In R, you can get the unique levels of a factor (i.e. a categorical variable) by calling `factor(df$workerid)`. In webppl, we would write 
+~~~~
+_.uniq(_.pluck(df,"workerid"))
+~~~~
+
+This can be useful for later grouping the data.
 
 #### filter / group_by
 
-In R + tidyr, you subset data by `filter(df, condition=="wonky")`. Here is a very similar looking function called `subset`
+In R + tidyr, you subset data by `filter(df, workerid=="24")`. Here is a function with very similar looking syntax called `subset`
 
 ~~~~
 var subset = function(df, key, value){
@@ -47,5 +55,5 @@ var subset = function(df, key, value){
 	},df)
 }
 
-subset(data,"condition","wonky")
+subset(data,"workerid","24")
 ~~~~
