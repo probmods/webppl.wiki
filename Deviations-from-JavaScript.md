@@ -77,3 +77,13 @@ var f = function() {
 
 f() // => 1
 ```
+
+### Applying anonymous functions *requires* parentheses
+
+In JavaScript, the parentheses around the anonymous function below are optional, but in WebPPL, parentheses around the anonymous function are required. So the following will return `3` only when there are parentheses. Without them, the program will not run.
+
+```js
+(function() {
+  return 3;
+})()
+```
