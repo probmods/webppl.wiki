@@ -57,3 +57,5 @@ var subset = function(df, key, value){
 
 subset(data,"workerid","24")
 ~~~~
+
+- Long says: You can accomplish this using `_.where`, e.g., `_.where(listOfPlays, {author: "Shakespeare", year: 1611})` will return all rows with Shakespeare as the author and 1611 as the year. `_.groupBy` also exists.
