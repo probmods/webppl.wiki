@@ -58,7 +58,7 @@
 ### Morning: Agents (2.5h)
 
 - Resources
-  - This is directly based on agentmodels.org, which by then will hopefully be fairly smooth.
+  - This is based on agentmodels.org, which by then will hopefully be fairly smooth.
 - Algorithms
   - Enumeration + caching
   - Nested inference
@@ -78,7 +78,7 @@
 - Resources
   - This is a shortened version of MH's BDA course.
   - http://forestdb.org/models/bayesian-data-analysis.html
-    - In contrast to this page, we might want two real datasets
+    - In contrast to this page, we might want 2-3 real datasets
 - Algorithms
   - MCMC
     - Incremental
