@@ -20,15 +20,18 @@
   - The WebPPL language
     - ERPs as reified distributions
     - Visualizing distributions
+    - Examples that illustrate the language
+      - Coin flipping
+      - Geometric distribution as example with structure change
   - Conditioning and factors
+  - Inference operators
   - Graphical models as programs with fixed control flow
-  - Inference patterns
+  - More interesting (but still simple) models
+    - Tug of war
+    - A simple data science example? Bayesian regression?
+  - (Inference patterns)
     - Screening off
     - Explaining away
-  - Illustrate all of this using simple models
-    - Coin flipping
-    - Medical diagnosis
-    - Tug of war
 
 ### Afternoon: A tour through model-space (3.5h)
 
