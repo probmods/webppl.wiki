@@ -62,7 +62,7 @@
 - Algorithms
   - Enumeration + caching
   - Nested inference
-- Modeling
+- Content
   - Reasoning about reasoning via nested conditioning
   - Multi-agent reasoning
   - Language understanding
