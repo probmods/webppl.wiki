@@ -23,6 +23,7 @@
     - Examples that illustrate the language
       - Coin flipping
       - Geometric distribution as example with structure change
+        - Recursion
   - Conditioning and factors
   - Inference operators
   - Graphical models as programs with fixed control flow
@@ -41,11 +42,11 @@
   - Particle filters
   - Basic MCMC
 - Content
-  - Recursion
   - Markov models
     - -> HMMs
       - -> PCFGs
   - Hierarchical models
+    - Bags of marbles
   - Mixture models
     - Topic models
   - Logistic regression
@@ -54,22 +55,7 @@
 
 ## Day 2
 
-### Morning: Bayesian data analysis (2.5h)
-
-- Resources
-  - This is a shortened version of MH's BDA course.
-- Algorithms
-  - MCMC
-    - Incremental
-    - HMC
-  - Variational inference
-- Content
-  - Input/output of data
-  - Occam's razor
-  - Various models useful for BDA
-  - Use BDA to compare two of the models shown earlier on a dataset, e.g. logistic regression vs Bayesian neural net
-
-### Afternoon: Agents (3.5h)
+### Morning: Agents (2.5h)
 
 - Resources
   - This is directly based on agentmodels.org, which by then will hopefully be fairly smooth.
@@ -78,6 +64,7 @@
   - Nested inference
 - Modeling
   - Reasoning about reasoning via nested conditioning
+  - Multi-agent reasoning
   - Language understanding
   - Modeling agents
     - Planning as inference
@@ -85,3 +72,21 @@
       - + visualizations
     - POMDPS
     - Inferring beliefs, preferences, and other properties from observed behavior
+
+### Afternoon: Bayesian data analysis and making predictions from data (3.5h)
+
+- Resources
+  - This is a shortened version of MH's BDA course.
+  - http://forestdb.org/models/bayesian-data-analysis.html
+    - In contrast to this page, we might want two real datasets
+- Algorithms
+  - MCMC
+    - Incremental
+    - HMC
+  - Variational inference
+- Content
+  - *MH to revise content*
+  - Input/output of data
+  - Occam's razor
+  - Various models useful for BDA
+  - Use BDA to compare two of the models shown earlier on a dataset, e.g. logistic regression vs Bayesian neural net
