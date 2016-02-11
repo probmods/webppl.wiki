@@ -89,4 +89,7 @@
   - Input/output of data
   - Occam's razor
   - Various models useful for BDA
-  - Use BDA to compare two of the models shown earlier on a dataset, e.g. logistic regression vs Bayesian neural net
+  - Use BDA to compare two of the models shown earlier on a dataset
+    - logistic regression vs Bayesian neural net
+    - a rich cognitive model vs regression
+    - text analysis models (topic models, hmms, etc)
