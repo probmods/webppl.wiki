@@ -1,0 +1,30 @@
+This is a set of notes to plan the way forward for the various variational / neurally guided / amortized inference efforts in WebPPL.
+
+In general we augment our target probabilistic program with a side computation (the 'guide') that makes decisions about which distribution to actually sample from at each sample statement. The perfect guide would result in samples from the posterior, accounting for factors, and thus be a perfect importance distribution. The goal is thus to learn a guide that has minimum distance between guided distribution and target model posterior. In general we generally use guides that have continuous parameters, giving a continuous optimization problem. There are various ways to formalize (/approximate) the objective and to try to optimize it.
+
+# Formulations
+
+We've been playing with several different flavors of objective / optimization.
+
+## Variational 
+
+The objective is the ELBo: KL(guided, target). The expectation depends on the guide, so the gradient is a bit subtle. One approach is to derive a form for the gradient given samples form the guide, which depends on the guide gradient; the other is to re-parametrize, when possible, such that the guide looks like independent samples followed by some arithmetic.
+
+### Re-parametrization
+
+### Variance reduction
+
+This big issue is the variance of the gradient estimators. Re-parametrization is reported to have much lower variance than 
+
+## Self-training
+
+Here the objective is the (possibly more sensible) 'evidence upper bound' (EUBo): KL(target, guided). The expectation requires posterior samples, on the bright side once we have those training traces we simple optimize the probability of the guide making the training choices (i.e. it becomes simple maximum likelihood). 
+
+This is a kind of apprenticeship training where the training examples come from a known-to-converge Monte Carlo algorithm for the target model. For example, Ritchie, et al, use a particle filter with enough particles to get good posterior samples. Could also use MCMC.
+
+By using the guide as part of the teacher algorithm (e.g. a particle filter with guide as importance distribution) there is the potential for bootstrapping -- this need to be evaluated.
+
+
+# Guide families
+
+simplest is mean-field. more interesting are various neural families, that pass information around in order to help approximate posterior dependence (that isn't prior).
