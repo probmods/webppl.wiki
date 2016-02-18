@@ -8,7 +8,7 @@ We've been playing with several different flavors of objective / optimization.
 
 The objective is the ELBo (aka free energy): KL(guided, target). The expectation in the KL depends on the guide, so the gradient is a bit subtle. One approach is to derive a form for the gradient given samples from the guide, which ends up as the log likelihood ratio guided/target times guide gradient (call this version the LR approach); the other is to re-parametrize guided random choices, when possible, such that the guide looks like independent samples followed by some arithmetic (call this the reparam approach).
 
-The connection between this approach and reinforcement learning is useful....
+The connection between this approach and reinforcement learning is useful. See for example [Reinforced Variational Inference](http://arkitus.com/files/nips-15-weber-reinforced-inference.pdf).
 
 ## Combining them
 
@@ -34,6 +34,14 @@ If the markov blanket of a random choice is known, variance can be reduced by 'i
 ### Relaxing discrete variables to continuous
 
 Sometimes discrete ERPs can be replaced by continuous (eg discrete(probs) becomes dirichlet(alpha*probs)). This allows us to use the reparam method instead of the LR method, reducing variance. The main obstacle is when the discrete variable was needed in a primitive that can't handle real -- especially `if`.
+
+### Other techniques
+
+There are a lot of approaches to variance reduction out there, and we'd probably do well to evaluate the options. Here's a list of some paper worth looking at for ideas:
+
+* [Local Expectation Gradients for Doubly Stochastic Variational Inference](http://arxiv.org/pdf/1503.01494v1.pdf)
+* [MuProp](http://arxiv.org/abs/1511.05176)
+* [Deterministic policy gradients](http://jmlr.org/proceedings/papers/v32/silver14.pdf)
 
 # Self-training Formulation
 
