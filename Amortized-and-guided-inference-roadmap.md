@@ -55,3 +55,15 @@ By using the guide as part of the teacher algorithm (e.g. a particle filter with
 # Guide families
 
 simplest is mean-field. more interesting are various neural families, that pass information around in order to help approximate posterior dependence (that isn't prior).
+
+# Examples
+
+## VAE
+
+## LDA
+
+LDA is tricky to do because the discrete topic-per-word variables happen late in the generative process, and there are a lot of them, resulting in very high variance for the LR method. Rao-Blackwellization helps, but isn't very feasible for generic inference. Some things to try:
+
+* Marginalize out the topic-per-word by enumerating the `generateWord(docTopicDist,topicWordDists)` function. If the number of topics is small, this should be reasonably efficient and allow us to use the reparam method for the dirichlet samples.
+* Use a neural guide family that shares params across documents and words. For example, for sampling the docTopicDist, use a guide NN that gets as input the word-count-vector; for the topicPerWord, take the topicDist and the word (or enumerate it out as above). By reducing the number of params, and sharing across documents/words, this may converge faster even with the noisy estimator.
+* Relax the discrete topicPerWord choice into a continuous mixtureOfTopicsPerWord vector?
