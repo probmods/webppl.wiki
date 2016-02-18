@@ -2,38 +2,36 @@ This is a set of notes to plan the way forward for the various variational / neu
 
 In general we augment our target probabilistic program with a side computation (the 'guide') that makes decisions about which distribution to actually sample from at each sample statement. The perfect guide would result in samples from the posterior, accounting for factors, and thus be a perfect importance distribution. The goal is thus to learn a guide that has minimum distance between guided distribution and target model posterior. In general we generally use guides that have continuous parameters, giving a continuous optimization problem. There are various ways to formalize (/approximate) the objective and to try to optimize it.
 
-# Formulations
-
 We've been playing with several different flavors of objective / optimization.
 
-## Variational 
+# Variational Formulation
 
 The objective is the ELBo (aka free energy): KL(guided, target). The expectation in the KL depends on the guide, so the gradient is a bit subtle. One approach is to derive a form for the gradient given samples from the guide, which ends up as the log likelihood ratio guided/target times guide gradient (call this version the LR approach); the other is to re-parametrize guided random choices, when possible, such that the guide looks like independent samples followed by some arithmetic (call this the reparam approach).
 
 The connection between this approach and reinforcement learning is useful....
 
-### Combining them
+## Combining them
 
 The two can be combined, using reparam for the guided choices where it can be done. However, the gradient only propagates backward until it hits a discrete choice, so this is most useful for models with discrete choices early in the generative process and continuous choices later. (Which is the opposite of, eg, LDA.)
 
-### Variance reduction
+## Variance reduction
 
 This big issue is the variance of the gradient estimators. Re-parametrization is reported to have much lower variance than LR. 
 
-#### Baseline
+### Baseline
 
 An estimate of the baseline 'value' can be subtracted from the 'reward' to reduce variance.
 We should try learning a neural net for the baseline as done in the recent deepmind paper. (Should also try parallel threaded updates.)
 
-#### Rao-Blackwellization
+### Rao-Blackwellization
 
+If the markov blanket of a random choice is known, variance can be reduced by 'ignoring' variables outside the markov blanket of each target variable. (Does this generalize to neural guides that introduce long range dependence?)
 
-
-#### Relaxing discrete variables to continuous
+### Relaxing discrete variables to continuous
 
 Sometimes discrete ERPs can be replaced by continuous (eg discrete(probs) becomes dirichlet(alpha*probs)). This allows us to use the reparam method instead of the LR method, reducing variance. The main obstacle is when the discrete variable was needed in a primitive that can't handle real -- especially `if`.
 
-## Self-training
+# Self-training Formulation
 
 Here the objective is the (possibly more sensible) 'evidence upper bound' (EUBo): KL(target, guided). The expectation in the KL requires posterior samples, on the bright side once we have those training traces we simply optimize the probability of the guide making the training choices (i.e. it becomes simple maximum likelihood). 
 
