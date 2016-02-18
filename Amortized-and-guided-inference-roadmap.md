@@ -8,7 +8,7 @@ We've been playing with several different flavors of objective / optimization.
 
 ## Variational 
 
-The objective is the ELBo: KL(guided, target). The expectation in the KL depends on the guide, so the gradient is a bit subtle. One approach is to derive a form for the gradient given samples form the guide, which ends up as the log likelihood ratio guided/target times guide gradient (call this version the LR approach); the other is to re-parametrize guided random choices, when possible, such that the guide looks like independent samples followed by some arithmetic (call this the reparam approach).
+The objective is the ELBo (aka free energy): KL(guided, target). The expectation in the KL depends on the guide, so the gradient is a bit subtle. One approach is to derive a form for the gradient given samples from the guide, which ends up as the log likelihood ratio guided/target times guide gradient (call this version the LR approach); the other is to re-parametrize guided random choices, when possible, such that the guide looks like independent samples followed by some arithmetic (call this the reparam approach).
 
 ### LR version
 
@@ -16,7 +16,7 @@ The objective is the ELBo: KL(guided, target). The expectation in the KL depends
 
 ### Combining them
 
-The two can be combined, using reparam for the guided choices where it can be done.
+The two can be combined, using reparam for the guided choices where it can be done. 
 
 ### Variance reduction
 
