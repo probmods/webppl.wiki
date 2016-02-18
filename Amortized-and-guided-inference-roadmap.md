@@ -10,19 +10,28 @@ We've been playing with several different flavors of objective / optimization.
 
 The objective is the ELBo (aka free energy): KL(guided, target). The expectation in the KL depends on the guide, so the gradient is a bit subtle. One approach is to derive a form for the gradient given samples from the guide, which ends up as the log likelihood ratio guided/target times guide gradient (call this version the LR approach); the other is to re-parametrize guided random choices, when possible, such that the guide looks like independent samples followed by some arithmetic (call this the reparam approach).
 
-### LR version
-
-### Re-parametrization version
+The connection between this approach and reinforcement learning is useful....
 
 ### Combining them
 
-The two can be combined, using reparam for the guided choices where it can be done. 
+The two can be combined, using reparam for the guided choices where it can be done. However, the gradient only propagates backward until it hits a discrete choice, so this is most useful for models with discrete choices early in the generative process and continuous choices later. (Which is the opposite of, eg, LDA.)
 
 ### Variance reduction
 
-This big issue is the variance of the gradient estimators. Re-parametrization is reported to have much lower variance than LR. For both, an estimate of the baseline 'value' can be subtracted from the 'reward' to reduce variance.
+This big issue is the variance of the gradient estimators. Re-parametrization is reported to have much lower variance than LR. 
 
-We should try learning a neural net for the baseline as done in the recent deepmind paper. Should also try parallel threaded updates.
+#### Baseline
+
+An estimate of the baseline 'value' can be subtracted from the 'reward' to reduce variance.
+We should try learning a neural net for the baseline as done in the recent deepmind paper. (Should also try parallel threaded updates.)
+
+#### Rao-Blackwellization
+
+
+
+#### Relaxing discrete variables to continuous
+
+Sometimes discrete ERPs can be replaced by continuous (eg discrete(probs) becomes dirichlet(alpha*probs)). This allows us to use the reparam method instead of the LR method, reducing variance. The main obstacle is when the discrete variable was needed in a primitive that can't handle real -- especially `if`.
 
 ## Self-training
 
