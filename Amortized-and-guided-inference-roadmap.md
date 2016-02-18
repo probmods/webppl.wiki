@@ -23,6 +23,10 @@ This big issue is the variance of the gradient estimators. Re-parametrization is
 An estimate of the baseline 'value' can be subtracted from the 'reward' to reduce variance.
 We should try learning a neural net for the baseline as done in the recent deepmind paper. (Should also try parallel threaded updates.)
 
+### Summing out discrete choices
+
+In cases where there is a discrete choice late in the generative process, which prevents gradients form propagating back to continuous choices earlier, it is sometimes practical to simply enumerate the traces from all the values of this choice. We should make this easier to do (e.g. an Enumerate directive or ERP argument?).
+
 ### Rao-Blackwellization
 
 If the markov blanket of a random choice is known, variance can be reduced by 'ignoring' variables outside the markov blanket of each target variable. (Does this generalize to neural guides that introduce long range dependence?)
