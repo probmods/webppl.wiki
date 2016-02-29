@@ -35,6 +35,8 @@ If the markov blanket of a random choice is known, variance can be reduced by 'i
 
 Sometimes discrete ERPs can be replaced by continuous (eg discrete(probs) becomes dirichlet(alpha*probs)). This allows us to use the reparam method instead of the LR method, reducing variance. The main obstacle is when the discrete variable was needed in a primitive that can't handle real -- especially `if`.
 
+Can we relax or enumerate all discrete vars, and then add discrete randomization only at conditionals? i.e. we should only have to incur the variance hit for structure change.
+
 ### Other techniques
 
 There are a lot of approaches to variance reduction out there, and we'd probably do well to evaluate the options. Here's a list of some paper worth looking at for ideas:
