@@ -52,6 +52,8 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
   - Bayesian neural net
   - ...others?
 
+## Day 2: Algorithms
+
 ##Day 3: Bayesian data analysis and making predictions from data (3.5h)
 
 - Resources
