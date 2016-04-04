@@ -11,9 +11,6 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
     - https://probmods.org/conditioning.html
     - https://probmods.org/patterns-of-inference.html
     - http://agentmodels.org/chapters/02-webppl.html
-- Algorithms
-  - Rejection
-  - Enumeration
 - Content
   - Getting set up
     - Browser
@@ -31,15 +28,11 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
   - Graphical models as programs with fixed control flow
   - More interesting (but still simple) models
     - Tug of war
-    - A simple data science example? Bayesian regression?
 
 ###Part 2: A tour through model-space 
 
 - Resources
   - This is based partly on dippl, and partly on Forest, although we'll need to translate many of the models to webppl.
-- Algorithms
-  - Particle filters
-  - Basic MCMC
 - Content
   - Markov models
     - -> HMMs
@@ -53,6 +46,16 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
   - ...others?
 
 ## Day 2: Algorithms
+- Content: Algorithms
+  - Rejection
+  - Enumeration
+  - Particle filters
+  - Basic MCMC
+  - MCMC
+    - Incremental
+    - HMC
+  - Variational inference
+  -Challenges: give models without Infer options and ask students to choose algorithms to make inference work.
 
 ##Day 3: Bayesian data analysis and making predictions from data (3.5h)
 
@@ -60,11 +63,6 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
   - This is a shortened version of MH's BDA course.
   - http://forestdb.org/models/bayesian-data-analysis.html
     - In contrast to this page, we might want 2-3 real datasets
-- Algorithms
-  - MCMC
-    - Incremental
-    - HMC
-  - Variational inference
 - Content
   - *MH to revise content*
   - Input/output of data
