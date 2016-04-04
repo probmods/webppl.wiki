@@ -1,6 +1,8 @@
 Each day is about 3hrs of teaching. (The first day maybe a little longer?)
 
-## Day 1: Introduction
+## Day 1 
+
+###Part 1: Introduction
 
 - Resources
   - This is a mashup of the introductory chapters of dippl, probmods, and agentmodels.
@@ -30,11 +32,8 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
   - More interesting (but still simple) models
     - Tug of war
     - A simple data science example? Bayesian regression?
-  - (Inference patterns)
-    - Screening off
-    - Explaining away
 
-##Day 2: A tour through model-space 
+###Part 2: A tour through model-space 
 
 - Resources
   - This is based partly on dippl, and partly on Forest, although we'll need to translate many of the models to webppl.
@@ -53,25 +52,7 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
   - Bayesian neural net
   - ...others?
 
-## Day 3: Agents (2.5h)
-
-- Resources
-  - This is based on agentmodels.org, which by then will hopefully be fairly smooth.
-- Algorithms
-  - Enumeration + caching
-  - Nested inference
-- Content
-  - Reasoning about reasoning via nested conditioning
-  - Multi-agent reasoning
-  - Language understanding
-  - Modeling agents
-    - Planning as inference
-    - MDPs
-      - + visualizations
-    - POMDPS
-    - Inferring beliefs, preferences, and other properties from observed behavior
-
-##Day 4: Bayesian data analysis and making predictions from data (3.5h)
+##Day 3: Bayesian data analysis and making predictions from data (3.5h)
 
 - Resources
   - This is a shortened version of MH's BDA course.
@@ -91,3 +72,21 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
     - logistic regression vs Bayesian neural net
     - a rich cognitive model vs regression
     - text analysis models (topic models, hmms, etc)
+
+## Day 4: Agents (2.5h)
+
+- Resources
+  - This is based on agentmodels.org, which by then will hopefully be fairly smooth.
+- Algorithms
+  - Enumeration + caching
+  - Nested inference
+- Content
+  - Reasoning about reasoning via nested conditioning
+  - Multi-agent reasoning
+  - Language understanding
+  - Modeling agents
+    - Planning as inference
+    - MDPs
+      - + visualizations
+    - POMDPS
+    - Inferring beliefs, preferences, and other properties from observed behavior
