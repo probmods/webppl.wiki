@@ -1,6 +1,6 @@
-## Day 1
+Each day is about 3hrs of teaching. (The first day maybe a little longer?)
 
-### Morning: Introduction (2.5h)
+## Day 1: Introduction
 
 - Resources
   - This is a mashup of the introductory chapters of dippl, probmods, and agentmodels.
@@ -34,7 +34,7 @@
     - Screening off
     - Explaining away
 
-### Afternoon: A tour through model-space (3.5h)
+##Day 2: A tour through model-space 
 
 - Resources
   - This is based partly on dippl, and partly on Forest, although we'll need to translate many of the models to webppl.
@@ -53,9 +53,7 @@
   - Bayesian neural net
   - ...others?
 
-## Day 2
-
-### Morning: Agents (2.5h)
+## Day 3: Agents (2.5h)
 
 - Resources
   - This is based on agentmodels.org, which by then will hopefully be fairly smooth.
@@ -73,7 +71,7 @@
     - POMDPS
     - Inferring beliefs, preferences, and other properties from observed behavior
 
-### Afternoon: Bayesian data analysis and making predictions from data (3.5h)
+##Day 4: Bayesian data analysis and making predictions from data (3.5h)
 
 - Resources
   - This is a shortened version of MH's BDA course.
