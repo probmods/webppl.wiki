@@ -1,5 +1,7 @@
 Each day is about 3hrs of teaching. (The first day maybe a little longer?)
 
+We will make a web book for the content. Some content may be copied from dippl/probmods/forest (with links back)...
+
 ## Day 1 
 
 ###Part 1: Introduction
@@ -55,7 +57,7 @@ Each day is about 3hrs of teaching. (The first day maybe a little longer?)
     - Incremental
     - HMC
   - Variational inference
-  -Challenges: give models without Infer options and ask students to choose algorithms to make inference work.
+  - Challenges: give models without Infer options and ask students to choose algorithms to make inference work.
 
 ##Day 3: Bayesian data analysis and making predictions from data (3.5h)
 
