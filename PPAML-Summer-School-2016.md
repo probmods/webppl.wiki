@@ -47,7 +47,9 @@ We will make a web book for the content. Some content may be copied from dippl/p
   - Bayesian neural net
   - ...others?
 
-## Day 2: Algorithms
+## Day 2: 
+
+### Part 1: Algorithms
 - Content: Algorithms
   - Rejection
   - Enumeration
@@ -59,23 +61,10 @@ We will make a web book for the content. Some content may be copied from dippl/p
   - Variational inference
   - Challenges: give models without Infer options and ask students to choose algorithms to make inference work.
 
-##Day 3: Bayesian data analysis and making predictions from data (3.5h)
+### Part 2: Making predictions from data
+- Is this a thing?
 
-- Resources
-  - This is a shortened version of MH's BDA course.
-  - http://forestdb.org/models/bayesian-data-analysis.html
-    - In contrast to this page, we might want 2-3 real datasets
-- Content
-  - *MH to revise content*
-  - Input/output of data
-  - Occam's razor
-  - Various models useful for BDA
-  - Use BDA to compare two of the models shown earlier on a dataset
-    - logistic regression vs Bayesian neural net
-    - a rich cognitive model vs regression
-    - text analysis models (topic models, hmms, etc)
-
-## Day 4: Agents (2.5h)
+## Day 3: Agents
 
 - Resources
   - This is based on agentmodels.org, which by then will hopefully be fairly smooth.
@@ -92,3 +81,21 @@ We will make a web book for the content. Some content may be copied from dippl/p
       - + visualizations
     - POMDPS
     - Inferring beliefs, preferences, and other properties from observed behavior
+  - RSA
+
+##Day 4: Bayesian data analysis
+
+- Resources
+  - This is a shortened version of MH's BDA course.
+  - http://forestdb.org/models/bayesian-data-analysis.html
+    - In contrast to this page, we might want 2-3 real datasets
+- Content
+  - *MH to revise content*
+  - Input/output of data
+  - Occam's razor
+  - Various models useful for BDA
+  - Use BDA to compare two of the models shown earlier on a dataset
+    - logistic regression vs Bayesian neural net
+    - a rich cognitive model vs regression
+    - text analysis models (topic models, hmms, etc)
+
