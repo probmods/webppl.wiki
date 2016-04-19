@@ -17,4 +17,4 @@ Private:
 Abandoned:
 - [caches](https://github.com/iffsid/webppl-caches): cache inference results to disk
 - [formal](https://github.com/kimmyg/webppl-formal): static analysis in Racket for WebPPL
-- [isosmc](https://github.com/stuhlmueller/isosmc): ?
+- [isosmc](https://github.com/stuhlmueller/isosmc): utils for defining sequences of distributions for smc
