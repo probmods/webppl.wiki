@@ -11,9 +11,6 @@
 - [adnn](https://github.com/dritchie/adnn): automatic differentiation library used for daipp
 - [oed](https://github.com/lydaniel/oed): optimal experimental design
 
-Private:
-- coarse to fine
-
 Abandoned:
 - [caches](https://github.com/iffsid/webppl-caches): cache inference results to disk
 - [formal](https://github.com/kimmyg/webppl-formal): static analysis in Racket for WebPPL
