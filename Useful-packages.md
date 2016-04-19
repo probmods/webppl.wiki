@@ -7,7 +7,7 @@
 - [viz](https://github.com/probmods/webppl-viz): visualization utilities
 - [gridworld](https://github.com/agentmodels/webppl-gridworld): agent simulations
 - [timeit](https://github.com/stuhlmueller/webppl-timeit): timing utilities
-- [intercache](https://github.com/stuhlmueller/webppl-intercache): caching library used for deep amortized inference (daipp)
+- [intercache](https://github.com/stuhlmueller/webppl-intercache): interpolating cache
 - [adnn](https://github.com/dritchie/adnn): automatic differentiation library used for daipp
 - [oed](https://github.com/lydaniel/oed): optimal experimental design
 
