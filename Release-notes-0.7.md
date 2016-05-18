@@ -60,7 +60,7 @@ Previously `deltaERP` and `categoricalERP` were not ERPs, they were functions th
 ```js
 // sampling
 // previously
-sample(categoricalERP([.5, .5], [a, b]))
+sample(categoricalERP([.5, .5], [a, b]), [])
 // now
 sample(Categorical({ps: [.5, .5], vs: [a, b]}))
 
