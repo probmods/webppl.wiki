@@ -86,9 +86,16 @@ The `Infer` function now provides a unified interface for computing marginals/pe
 
 ```js
 // previously
-MCMC(thunk, {samples: 1})
+MCMC(function() {
+  // some code
+  //
+}, {samples: 1})
+
 // now
-Infer(thunk, {method: 'MCMC', samples: 1})
+Infer({method: 'MCMC', samples: 1}, function() {
+  // some code
+  //
+})
 ```
 
 Note: We plan to flip the order of `Infer`'s arguments. i.e. `Infer(options, thunk)`
