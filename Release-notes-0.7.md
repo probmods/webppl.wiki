@@ -98,4 +98,3 @@ Infer({method: 'MCMC', samples: 1}, function() {
 })
 ```
 
-Note: We plan to flip the order of `Infer`'s arguments. i.e. `Infer(options, thunk)`
