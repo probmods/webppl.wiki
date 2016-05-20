@@ -63,4 +63,4 @@ f() // => 1
 
 ### `webppl` scripts must have a top-level return value
 
-Something must be returned at the end of a `webppl` function. If there is not some value evaluated at the end of a `webppl` script, you will get an error `Error: returnify`.
+The top-level WebPPL program must have a returnable object. For instance, if the last line of a program ended with `var foo = Enumerate(model, params);` there will be an error (`Error: returnify`). If it is modified so `var foo = Enumerate(model, params);foo` the error goes away.
