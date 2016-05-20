@@ -33,23 +33,6 @@ x // "Uncaught ReferenceError: x is not defined"
 
 See [#103](https://github.com/probmods/webppl/issues/103).
 
-### `arguments` not always available
-
-In some situations the built-in `arguments` may not be available for the entirety of the function body:
-
-```js
-var g = function() {};
-
-var f = function() {
-  g();
-  return arguments;
-};
-
-f(1,2,3); // => [], rather than [1,2,3]
-```
-
-See [#31](https://github.com/probmods/webppl/issues/31).
-
 ### Can't pass primitives to higher-order functions
 
 Higer-order functions written in WebPPL don't work when passed primitive JS functions. Perhaps less importantly, higher order JS primitives won't work when passed WebPPL functions.
