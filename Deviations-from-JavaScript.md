@@ -60,3 +60,7 @@ var f = function() {
 
 f() // => 1
 ```
+
+### `webppl` scripts must have a top-level return value
+
+Something must be returned at the end of a `webppl` function. If there is not some value evaluated at the end of a `webppl` script, you will get an error `Error: returnify`.
