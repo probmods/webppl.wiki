@@ -55,7 +55,7 @@ marginal.score(x)
 
 ## categoricalERP & deltaERP
 
-Previously `deltaERP` and `categoricalERP` were not ERPs, they were functions that returned ERPs. `Categorical` is now a `Distribution` like any other, so we have:
+Previously `deltaERP` and `categoricalERP` were not ERPs, they were functions that returned ERPs. With this release `Categorical` and `Delta` are now `Distribution`s, so we have:
 
 ```js
 // sampling
@@ -69,9 +69,19 @@ sample(Categorical({ps: [.5, .5], vs: [a, b]}))
 categoricalERP([.5, .5], [a, b]).score([], a)
 // now
 Categorical({ps: [.5, .5], vs: [a, b]}).score(a)
-```
 
-TODO: Describe what happened to `deltaERP`
+// sampling
+// previously
+sample(deltaERP(val), [])
+// now
+sample(Delta({v: val}))
+
+// scoring
+// previously
+deltaERP(val).score([], x)
+// now
+Delta({v: val}).score(x)
+```
 
 ## Misc
 
@@ -97,4 +107,3 @@ Infer({method: 'MCMC', samples: 1}, function() {
   //
 })
 ```
-
