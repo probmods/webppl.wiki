@@ -39,8 +39,6 @@ gaussianERP.score([0, 1], x)
 Gaussian({mu: 0, sigma: 1}).score(x)
 ```
 
-Note: The preferred way to compute the score may soon become `score(dist, x)`.
-
 Computing the score of a value under a marginal distribution is a special case of this:
 
 ```js
