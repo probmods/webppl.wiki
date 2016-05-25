@@ -1,5 +1,3 @@
-TODO: Move these notes to repo?
-
 # ERPs replaced with Distributions
 
 * [Documentation](http://webppl.readthedocs.io/en/dev/distributions.html)
