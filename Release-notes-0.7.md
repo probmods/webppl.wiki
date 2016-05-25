@@ -55,7 +55,7 @@ marginal.score(x)
 
 ## categoricalERP & deltaERP
 
-Previously `deltaERP` and `categoricalERP` were not ERPs, they were functions that returned ERPs. With this release `Categorical` and `Delta` are now `Distribution`s, so we have:
+Previously `deltaERP` and `categoricalERP` were not ERPs, they were functions that returned ERPs. This inconsistency has been remove -- `Categorical` and `Delta` are each represented as a `Distribution`.
 
 ```js
 // sampling
