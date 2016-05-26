@@ -1,6 +1,6 @@
 # ERPs replaced with Distributions
 
-* [Documentation](http://webppl.readthedocs.io/en/dev/distributions.html)
+* [Documentation](http://webppl.readthedocs.io/en/master/distributions.html)
 * Issue [#246](https://github.com/probmods/webppl/issues/246)
 * Issue [#268](https://github.com/probmods/webppl/issues/268)
 
@@ -85,7 +85,7 @@ Delta({v: val}).score(x)
 
 # Unified Inference Interface
 
-* [Documentation](http://webppl.readthedocs.io/en/dev/inference.html)
+* [Documentation](http://webppl.readthedocs.io/en/master/inference.html)
 * Issue [#86](https://github.com/probmods/webppl/issues/86)
 
 The `Infer` function now provides a unified interface for computing marginals/performing inference. For example:
